@@ -1,4 +1,4 @@
-# **> Welcome to the ludo_5_cross_5 wiki!**
+# ** Welcome to the ludo_5_cross_5 wiki!**
 ## For Playing it online click ![here](https://ludo-5x5.herokuapp.com/).
 ## For Running it locally.
 1. Make sure you have installed [Node.js](https://nodejs.org/en/).
